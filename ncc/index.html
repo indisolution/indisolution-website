@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IndiSolution for NCC</title>
+<meta name="claude:search" content="A phone-first slide presentation of IndiSolution software for NCC units and Group HQs, swiped sideways one page at a time like stories. Each slide shows one zoomed real app screen from Unit Accounts, Camp Suite 360, Operations and Monitoring, the newsletter maker or Service Writer, with bold colours, animated callouts and a call button for a demo.">
+<link rel="artifact-thumbnail" href="og.jpg">
+<meta name="description" content="Software for NCC units and Group HQs: Unit Accounts, Camp Suite 360, Operations & Monitoring, newsletters and Service Writer. Swipe through real screens and call for a free demo.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IndiSolution">
+<meta property="og:title" content="IndiSolution for NCC: less register work, more time with cadets">
+<meta property="og:description" content="Unit Accounts, Camp Suite 360, Monitoring, Newsletters and Service Writer. Swipe through real screens and call for a free demo.">
+<meta property="og:url" content="https://indisolution.in/ncc/">
+<meta property="og:image" content="https://indisolution.in/ncc/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+<style>
+/*
+VOICE: confident and warm, a colleague showing what saves the office hours; short bold lines.
+IDEA: phone stories you tap through, each one a single job done by the software.
+PICTURE: one zoomed, readable piece of a real app screen per slide, tilted like a card, with callout stickers.
+COLOUR and TYPE: a bold colour for each product (navy, camp green, monitoring gold, newsletter teal, writer slate), saffron stickers; Mukta 800.
+LAYOUT: full-screen portrait pages swiped sideways; story bar on top, call button always in reach.
+*/
+:root{color-scheme:dark;--saf:#F29A3A;--saf-d:#7A3B06;--cream:#FFF8EC}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;background:#07101F}
+body{font:17px/1.45 'Mukta',system-ui,sans-serif;color:#fff}
+main{position:relative;max-width:520px;height:100svh;margin:0 auto;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+main::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100svh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;gap:10px;padding:34px 20px 74px;position:relative;overflow:hidden}
+.ua{background:linear-gradient(160deg,#0E2245,#1B4179)}
+.camp{background:linear-gradient(160deg,#103325,#1F5E45)}
+.mon{background:linear-gradient(160deg,#33280E,#64501C)}
+.nl{background:linear-gradient(160deg,#0B3C47,#157083)}
+.sw{background:linear-gradient(160deg,#151F33,#2A4166)}
+.navy{background:radial-gradient(120% 80% at 80% 0%,#21447F 0%,#0B1A36 60%)}
+.paper{background:var(--cream);color:#14203A}
+h1,h2{margin:0;font-weight:800;line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(40px,12vw,58px)}
+h2{font-size:clamp(30px,8.8vw,42px)}
+p{margin:0}
+.sub{font-size:18px;color:#D8E1F0}
+.sub b,.lead b{color:#fff;font-weight:800}
+.paper .sub{color:#3D4557}.paper b{color:#14203A}
+.top{display:flex;justify-content:space-between;align-items:center}
+.pill{font-size:14px;font-weight:800;background:rgba(255,255,255,.14);padding:3px 12px;border-radius:99px}
+.step{font-size:14px;font-weight:600;color:rgba(255,255,255,.7)}
+.stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;margin:0 -10px;padding:18px 0}
+.frame{position:relative;display:inline-block;max-width:100%}
+.stage img{display:block;max-width:100%;max-height:calc(100svh - 360px);object-fit:contain;background:#fff;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.2);transform:rotate(-1.2deg);cursor:zoom-in}
+.chip{position:absolute;z-index:2;font-size:15px;font-weight:800;background:var(--saf);color:#2A1503;padding:5px 12px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,.35);white-space:nowrap;pointer-events:none}
+.chip.tl{top:-16px;left:-2px;transform:rotate(-3deg)}
+.chip.br{bottom:-16px;right:-2px;transform:rotate(2deg)}
+.phones .chip.tl{top:16%;left:2px}.phones .chip.br{bottom:22%;right:2px}
+/* cover */
+.collage{position:absolute;inset:0;pointer-events:none}
+.collage img{position:absolute;border-radius:12px;box-shadow:0 20px 40px rgba(0,0,0,.5);background:#fff}
+.c1{width:62%;top:9%;right:-8%;transform:rotate(6deg)}
+.c2{width:52%;top:22%;left:-6%;transform:rotate(-7deg)}
+.c3{width:44%;top:36%;right:6%;transform:rotate(-2deg)}
+.cover-fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,26,54,0) 25%,rgba(11,26,54,.92) 58%,#0B1A36 72%)}
+.cover-text{position:relative;margin-top:auto;display:flex;flex-direction:column;gap:12px}
+.brand{position:relative;display:flex;align-items:center;gap:10px;font-size:22px;font-weight:800}
+.brand img{width:44px;height:44px}
+.kicker{font-size:16px;font-weight:800;color:var(--saf)}
+.lead{font-size:19px;color:#D8E1F0}
+.hint{display:flex;align-items:center;gap:8px;font-size:16px;color:#AFC0DE}
+.hint svg{animation:nudge 1.4s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(7px)}}
+/* problem */
+.lines{flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.line{font-size:clamp(24px,6.8vw,30px);font-weight:800;line-height:1.15;color:#14203A;padding-left:16px;border-left:5px solid var(--saf)}
+.line span{display:block;font-size:17px;font-weight:600;color:#5A6273;margin-top:2px}
+.punch{font-size:clamp(26px,7.4vw,34px);font-weight:800;color:#B3570C}
+/* toolkit */
+.tiles{flex:1;display:flex;flex-direction:column;justify-content:center;gap:9px}
+.tile{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 10px;padding:12px 14px;border-radius:14px;color:#fff;text-decoration:none;cursor:pointer;border:0;font:inherit;text-align:left}
+.tile b{font-size:20px;font-weight:800}
+.tile small{grid-column:1;font-size:15px;color:rgba(255,255,255,.8)}
+.tile em{grid-row:span 2;grid-column:2;font-style:normal;font-size:13px;font-weight:800;background:rgba(255,255,255,.18);padding:2px 10px;border-radius:99px}
+/* phones */
+.phones{flex:1;min-height:0;display:flex;gap:12px;align-items:center;justify-content:center;position:relative;padding:12px 0}
+.phones img{width:46%;height:auto;max-height:100%;object-fit:contain;border-radius:26px;border:7px solid #0A1A12;box-shadow:0 18px 40px rgba(0,0,0,.5);background:#fff;cursor:zoom-in}
+.phones img:first-child{transform:rotate(-4deg)}
+.phones img:nth-child(2){transform:rotate(3deg) translateY(18px)}
+/* start + cta */
+.trial{background:var(--saf);color:#2A1503;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:4px}
+.trial b{font-size:clamp(30px,9vw,40px);line-height:1;font-weight:800}
+.steps{flex:1;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.st{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.st i{font-style:normal;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#14203A;color:#fff;font-weight:800;font-size:19px}
+.st p{font-size:17px;color:#3D4557}
+.st b{display:block;font-size:20px}
+.ctas{display:flex;flex-direction:column;gap:10px}
+.btn{display:flex;align-items:center;gap:12px;padding:15px 18px;border-radius:16px;text-decoration:none;font-weight:800;font-size:21px;min-height:56px}
+.btn small{display:block;font-size:14px;font-weight:600;opacity:.85}
+.btn.call{background:var(--saf);color:#2A1503}
+.btn.wa{background:#1F8F55;color:#fff}
+.btn.plain{background:rgba(255,255,255,.12);color:#fff}
+.btn svg{flex:none}
+/* chrome */
+.bar{position:fixed;top:10px;left:50%;transform:translateX(-50%);width:min(500px,calc(100% - 24px));display:flex;gap:3px;z-index:6}
+.bar i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.28);overflow:hidden}
+.bar i.done{background:rgba(255,255,255,.95)}
+.bar i.now{background:var(--saf)}
+.bar.dk i{background:rgba(20,32,58,.2)}.bar.dk i.done{background:#14203A}.bar.dk i.now{background:#D9731A}
+.ctrl{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:min(500px,calc(100% - 24px));display:flex;justify-content:space-between;align-items:center;z-index:6;pointer-events:none}
+.ctrl>*{pointer-events:auto}
+.arrows{display:flex;gap:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.35);color:#fff;font:800 22px/1 'Mukta',sans-serif;cursor:pointer}
+.arrows button:disabled{opacity:.3}
+.fab{display:flex;align-items:center;gap:8px;background:var(--saf);color:#2A1503;text-decoration:none;font-weight:800;font-size:16px;padding:10px 16px;border-radius:99px;box-shadow:0 8px 22px rgba(0,0,0,.4);animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{box-shadow:0 8px 22px rgba(0,0,0,.4),0 0 0 0 rgba(242,154,58,.6)}70%{box-shadow:0 8px 22px rgba(0,0,0,.4),0 0 0 14px rgba(242,154,58,0)}100%{box-shadow:0 8px 22px rgba(0,0,0,.4),0 0 0 0 rgba(242,154,58,0)}}
+.fab.hide{opacity:0;pointer-events:none}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+/* motion */
+.js .s .a1,.js .s .a2,.js .s .a4{opacity:0;transform:translateY(18px);transition:opacity .5s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.js .s .a3{opacity:0;transform:scale(.9) rotate(-3deg);transition:opacity .55s .25s,transform .7s .25s cubic-bezier(.2,.9,.25,1.1)}
+.js .s .chip{opacity:0;transition:opacity .35s .85s,transform .45s .85s cubic-bezier(.3,1.6,.5,1)}
+.js .s .chip.tl{transform:rotate(-3deg) scale(.4)}.js .s .chip.br{transform:rotate(2deg) scale(.4)}
+.js .s .a2{transition-delay:.12s}.js .s .a4{transition-delay:.35s}
+.js .s.on .a1,.js .s.on .a2,.js .s.on .a4{opacity:1;transform:none}
+.js .s.on .a3{opacity:1;transform:none}
+.js .s.on .chip{opacity:1}.js .s.on .chip.tl{transform:rotate(-3deg)}.js .s.on .chip.br{transform:rotate(2deg)}
+.js .s .line{opacity:0;transform:translateX(-20px);transition:opacity .45s,transform .45s}
+.js .s.on .line{opacity:1;transform:none}
+.js .s.on .line:nth-child(2){transition-delay:.25s}.js .s.on .line:nth-child(3){transition-delay:.5s}.js .s.on .line:nth-child(4){transition-delay:.75s}.js .s.on .punch{transition-delay:1.05s}
+.js .collage img{opacity:0;transition:opacity .7s,translate .9s cubic-bezier(.2,.8,.2,1);translate:0 40px}
+.js .on .collage img{opacity:1;translate:0 0}
+.js .on .collage .c2{transition-delay:.15s}.js .on .collage .c3{transition-delay:.3s}
+dialog{border:0;padding:0;background:transparent;width:100vw;height:100svh;max-width:100vw;max-height:100svh}
+dialog::backdrop{background:rgba(5,10,20,.94)}
+dialog div{width:100%;height:100%;overflow:auto;display:grid;place-items:center;padding:14px}
+dialog img{width:min(1100px,200vw);max-width:none;border-radius:8px;background:#fff}
+dialog button{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#0B1A36;font:800 24px/1 'Mukta',sans-serif}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(max-height:700px){.s{gap:7px;padding-top:28px}.sub{font-size:16px}.tile{padding:8px 12px}.tile b{font-size:18px}.line span{font-size:15px}.st p{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar" aria-hidden="true"></div>
+<main id="deck">
+
+<section class="s navy">
+<div class="collage" aria-hidden="true">
+<img class="c1" src="img/camp-overview.jpg" alt="">
+<img class="c2" src="img/ua-approve.jpg" alt="">
+<img class="c3" src="img/nl-export.jpg" alt="">
+</div>
+<div class="cover-fade"></div>
+<div class="brand"><img src="img/logo.png" alt="IndiSolution peepal tree logo">IndiSolution</div>
+<div class="cover-text">
+<p class="kicker a1">For NCC units and Group HQs</p>
+<h1 class="a1">Less register work. More time with cadets.</h1>
+<p class="lead a2">Accounts, camps, training returns, newsletters and letters, <b>each done once, on the phone</b>.</p>
+<p class="hint a4"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>Swipe or tap the right side</p>
+</div>
+</section>
+
+<section class="s paper">
+<p class="kicker a1" style="color:#B3570C">Sound familiar?</p>
+<h2 class="a1">Every year, the same registers.</h2>
+<div class="lines">
+<p class="line">Camp strength<span>written into four different registers</span></p>
+<p class="line">Training returns<span>chased on WhatsApp, in different formats</span></p>
+<p class="line">Unit accounts<span>rushed the week before the audit board</span></p>
+<p class="line">Camp newsletter<span>made at midnight after closing day</span></p>
+</div>
+<p class="punch line">We built a tool for each one.</p>
+</section>
+
+<section class="s navy">
+<p class="kicker a1">What we have built</p>
+<h2 class="a1">Five tools. Real screens ahead.</h2>
+<p class="sub a2">Tap one to jump straight to it.</p>
+<div class="tiles a4">
+<button class="tile ua" data-go="ua"><b>Unit Accounts</b><em>Live</em><small>Vouchers, approval, BRS, audit board</small></button>
+<button class="tile camp" data-go="camp"><b>Camp Suite 360</b><em>Demo ready</em><small>Reporting day to final accounts</small></button>
+<button class="tile mon" data-go="mon"><b>Operations &amp; Monitoring</b><em>Pilot</em><small>Classes across schools and colleges</small></button>
+<button class="tile nl" data-go="nl"><b>Newsletter maker</b><em>Demo ready</em><small>Camp and event newsletters</small></button>
+<button class="tile sw" data-go="sw"><b>Service Writer</b><em>Working app</em><small>Letters in the prescribed format</small></button>
+</div>
+</section>
+
+<section class="s ua">
+<div class="top"><span class="pill">Unit Accounts</span><span class="step">1 / 4</span></div>
+<h2 class="a1">Enter it once.</h2>
+<p class="sub a2">The clerk fills <b>fund, head, amount and narration</b>. One tap sends it to the OC.</p>
+<div class="stage a3"><div class="frame"><img src="img/ua-entry.jpg" alt="Unit Accounts voucher entry form"><span class="chip br">Save for OC review</span><span class="chip tl">No cash book recopying</span></div></div>
+</section><section class="s ua">
+<div class="top"><span class="pill">Unit Accounts</span><span class="step">2 / 4</span></div>
+<h2 class="a1">The OC passes it from a phone.</h2>
+<p class="sub a2">Every pending entry in one list. <b>Pass</b> or <b>return with a remark</b>.</p>
+<div class="stage a3"><div class="frame"><img src="img/ua-approve.jpg" alt="Unit Accounts list of entries awaiting the OC&#x27;s approval"><span class="chip tl">5 entries waiting</span><span class="chip br">Pass or return</span></div></div>
+</section><section class="s ua">
+<div class="top"><span class="pill">Unit Accounts</span><span class="step">3 / 4</span></div>
+<h2 class="a1">Bank reconciled. Month locked.</h2>
+<p class="sub a2">Import the SBI statement. Every line is matched to the books, then the month is <b>closed and locked</b>.</p>
+<div class="stage a3"><div class="frame"><img src="img/ua-brs.jpg" alt="Unit Accounts bank reconciliation statement"><span class="chip br">Unexplained difference ₹0.00</span></div></div>
+</section><section class="s ua">
+<div class="top"><span class="pill">Unit Accounts</span><span class="step">4 / 4</span></div>
+<h2 class="a1">Audit board? Already done.</h2>
+<p class="sub a2">The quarter summary comes <b>straight from the vouchers</b>. Print it or download it for Excel.</p>
+<div class="stage a3"><div class="frame"><img src="img/ua-audit.jpg" alt="Unit Accounts quarter summary for the audit board"><span class="chip br">Balance sheet tallies</span></div></div>
+</section>
+
+<section class="s camp">
+<div class="top"><span class="pill">Camp Suite 360 · camp.indisolution.in</span><span class="step">1 / 5</span></div>
+<h2 class="a1">No queue on reporting day.</h2>
+<p class="sub a2">Cadets scan a QR code, <b>find their own name</b> and get a token. One phone serves the whole line.</p>
+<div class="phones a3">
+<img src="img/camp-find-name.jpg" alt="Camp Suite reporting form on a phone, searching for a name">
+<img src="img/camp-token.jpg" alt="Camp Suite token number shown on a phone">
+<span class="chip tl">Find your name</span><span class="chip br">Token TKN-0334</span>
+</div>
+</section>
+
+<section class="s camp">
+<div class="top"><span class="pill">Camp Suite 360</span><span class="step">2 / 5</span></div>
+<h2 class="a1">Match the face. Register.</h2>
+<p class="sub a2">The desk checks the selfie, <b>meal choice</b> and biometric, then adds the cadet to the parade state.</p>
+<div class="stage a3"><div class="frame"><img src="img/camp-desk.jpg" alt="Camp Suite registration desk confirming a cadet&#x27;s token"><span class="chip tl">Veg · Non-veg · Egg</span><span class="chip br">One tap to register</span></div></div>
+</section><section class="s camp">
+<div class="top"><span class="pill">Camp Suite 360</span><span class="step">3 / 5</span></div>
+<h2 class="a1">The parade state writes itself.</h2>
+<p class="sub a2">Present, away, hospital and feeding strength, <b>calculated from check-ins</b>. Nothing typed twice.</p>
+<div class="stage a3"><div class="frame"><img src="img/camp-parade.jpg" alt="Camp Suite parade state by category"><span class="chip tl">Live parade state</span><span class="chip br">Feeding strength included</span></div></div>
+</section><section class="s camp">
+<div class="top"><span class="pill">Camp Suite 360</span><span class="step">4 / 5</span></div>
+<h2 class="a1">The Camp Commandant’s whole day.</h2>
+<p class="sub a2">Today’s programme and <b>budget used so far</b> on one screen.</p>
+<div class="stage a3"><div class="frame"><img src="img/camp-overview.jpg" alt="Camp Suite overview with today&#x27;s programme and expenditure"><span class="chip br">36% of budget used</span></div></div>
+</section><section class="s camp">
+<div class="top"><span class="pill">Camp Suite 360</span><span class="step">5 / 5</span></div>
+<h2 class="a1">Rations from feeding strength.</h2>
+<p class="sub a2">The cook-house knows <b>exactly what to draw</b>, and what to buy today.</p>
+<div class="stage a3"><div class="frame"><img src="img/camp-mess.jpg" alt="Camp Suite mess and ration requirements"><span class="chip br">Milk: purchase needed</span></div></div>
+</section>
+
+<section class="s mon">
+<div class="top"><span class="pill">Operations & Monitoring</span><span class="step">1 / 2</span></div>
+<h2 class="a1">Every institute at a glance.</h2>
+<p class="sub a2">Institutes, cadets, classes logged and <b>syllabus covered</b>, without a single phone call.</p>
+<div class="stage a3"><div class="frame"><img src="img/mon-dash.jpg" alt="Monitoring overview with syllabus coverage by institute"><span class="chip br">Syllabus coverage, live</span></div></div>
+</section><section class="s mon">
+<div class="top"><span class="pill">Operations & Monitoring</span><span class="step">2 / 2</span></div>
+<h2 class="a1">ANOs log the class on a phone.</h2>
+<p class="sub a2">Topic, attendance and <b>location recorded</b>, right after the class.</p>
+<div class="stage a3"><div class="frame"><img src="img/mon-att.jpg" alt="Monitoring training and attendance record"><span class="chip br">74 present of 80</span></div></div>
+</section><section class="s nl">
+<div class="top"><span class="pill">Newsletter maker</span><span class="step">1 / 2</span></div>
+<h2 class="a1">Type what happened.</h2>
+<p class="sub a2">Title, date, venue and <b>three highlights</b>. Add the photographs.</p>
+<div class="stage a3"><div class="frame"><img src="img/nl-editor.jpg" alt="Newsletter maker event details form"><span class="chip br">Done in minutes</span></div></div>
+</section><section class="s nl">
+<div class="top"><span class="pill">Newsletter maker</span><span class="step">2 / 2</span></div>
+<h2 class="a1">A newsletter, the same evening.</h2>
+<p class="sub a2">A <b>two-page A4 newsletter</b>, laid out and ready as a print-quality PDF.</p>
+<div class="stage a3"><div class="frame"><img src="img/nl-export.jpg" alt="Two-page A4 newsletter made by the newsletter maker"><span class="chip br">Print-ready PDF</span></div></div>
+</section><section class="s sw">
+<div class="top"><span class="pill">Service Writer</span><span class="step">1 / 2</span></div>
+<h2 class="a1">Pick the format.</h2>
+<p class="sub a2">Service letter, DO letter, statement of case, service paper and more.</p>
+<div class="stage a3"><div class="frame"><img src="img/sw-formats.jpg" alt="Service Writer document formats"><span class="chip br">Prescribed formats</span></div></div>
+</section><section class="s sw">
+<div class="top"><span class="pill">Service Writer</span><span class="step">2 / 2</span></div>
+<h2 class="a1">The letter, laid out correctly.</h2>
+<p class="sub a2">Numbering, references and signature block <b>in place</b>. Out comes an <b>editable Word file</b>. Works offline.</p>
+<div class="stage a3"><div class="frame"><img src="img/sw-letter.jpg" alt="Service Writer finished service letter"><span class="chip br">Export to Word</span></div></div>
+</section>
+
+<section class="s paper">
+<p class="kicker a1" style="color:#B3570C">Getting started</p>
+<h2 class="a1">Start small. Start this month.</h2>
+<div class="trial a2"><b>3 months free</b><span>Unit Accounts trial, set up for your unit’s funds.</span></div>
+<div class="steps a4">
+<div class="st"><i>1</i><p><b>A short demo</b>With your office staff, on your own phone.</p></div>
+<div class="st"><i>2</i><p><b>We set it up</b>Your funds, forms, approvals and formats.</p></div>
+<div class="st"><i>3</i><p><b>We stay with you</b>New clerk after a posting? We train them too.</p></div>
+</div>
+</section>
+
+<section class="s navy" id="last">
+<div class="brand"><img src="img/logo.png" alt="IndiSolution peepal tree logo">IndiSolution</div>
+<div style="flex:1"></div>
+<p class="kicker a1">Want this in your unit?</p>
+<h1 class="a1">Call us for a free demo.</h1>
+<p class="lead a2">Tell us which job takes the most time. <b>We’ll show you the tool for it, with your own staff.</b></p>
+<div class="ctas a4">
+<a class="btn call" href="tel:+917006515571"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span><small>Call</small>+91 70065 15571</span></a>
+<a class="btn wa" href="https://wa.me/917006515571?text=Hello%2C%20I%20would%20like%20a%20demo%20of%20IndiSolution%20for%20our%20NCC%20unit."><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.6 11.6 0 0 1-4.5-4c-.4-.5-1-1.7-1-2.8s.6-1.7.9-2 .5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.2.3 0 .5a8 8 0 0 0 3.9 3.4c.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l2 1c.3.1.5.2.5.3s0 .8-.2 1.3z"/></svg><span><small>WhatsApp</small>Message us</span></a>
+<a class="btn plain" href="https://indisolution.in"><span><small>admin@indisolution.in</small>indisolution.in</span></a>
+</div>
+</section>
+
+</main>
+<div class="ctrl">
+<div class="arrows"><button id="prev" aria-label="Previous slide">‹</button><button id="next" aria-label="Next slide">›</button></div>
+<a class="fab" id="fab" href="https://wa.me/917006515571?text=Hello%2C%20I%20would%20like%20a%20demo%20of%20IndiSolution%20for%20our%20NCC%20unit."><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Get a demo</a>
+</div>
+<dialog id="zoom" aria-label="Enlarged screen"><div><img id="zimg" alt=""></div><button id="zclose" aria-label="Close">×</button></dialog>
+<script>
+{
+  document.documentElement.classList.add('js');
+  const deck = document.getElementById('deck');
+  const slides = [...deck.querySelectorAll('.s')];
+  const bar = document.getElementById('bar'), prev = document.getElementById('prev'), next = document.getElementById('next'), fab = document.getElementById('fab');
+  bar.innerHTML = slides.map(() => '<i></i>').join('');
+  let cur = -1;
+  const show = i => {
+    if (i === cur) return;
+    cur = i;
+    slides.forEach((s, k) => s.classList.toggle('on', k === i));
+    [...bar.children].forEach((b, k) => { b.className = k < i ? 'done' : k === i ? 'now' : ''; });
+    prev.disabled = i === 0; next.disabled = i === slides.length - 1;
+    fab.classList.toggle('hide', i === slides.length - 1);
+    bar.classList.toggle('dk', slides[i].classList.contains('paper'));
+  };
+  const go = i => { i = Math.max(0, Math.min(slides.length - 1, i)); show(i); deck.scrollTo({ left: i * deck.clientWidth, behavior: 'smooth' }); };
+  const io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) show(slides.indexOf(e.target)); }, { root: deck, threshold: 0.6 });
+  slides.forEach(s => io.observe(s));
+  prev.addEventListener('click', () => go(cur - 1));
+  next.addEventListener('click', () => go(cur + 1));
+  const dlg = document.getElementById('zoom'), zimg = document.getElementById('zimg');
+  deck.addEventListener('click', e => {
+    const t = e.target;
+    if (t.closest('a,button')) {
+      const g = t.closest('[data-go]');
+      if (g) go(slides.findIndex(s => s.classList.contains(g.dataset.go) && s.querySelector('.stage,.phones')));
+      return;
+    }
+    if (t.tagName === 'IMG' && t.closest('.stage,.phones')) { zimg.src = t.src; zimg.alt = t.alt; dlg.showModal(); return; }
+    const r = deck.getBoundingClientRect();
+    if (e.clientX > r.left + r.width * 0.62) go(cur + 1);
+    else if (e.clientX < r.left + r.width * 0.3) go(cur - 1);
+  });
+  document.getElementById('zclose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target !== document.getElementById('zclose')) dlg.close(); });
+  document.addEventListener('keydown', e => {
+    if (dlg.open) return;
+    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); go(cur + 1); }
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(cur - 1); }
+  });
+  addEventListener('resize', () => deck.scrollTo({ left: cur * deck.clientWidth }));
+  show(0);
+}
+</script>
+</body>
+</html>
